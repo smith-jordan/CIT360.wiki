@@ -25,7 +25,8 @@ works and then adding the permissions for the network and web by adding the
 By following the tutorial I made the following app at this repository:
 https://github.com/smith-jordan/360portfolio.git
 
-The Class with the HTTP connection is the Main Activity under the JAVA folder. 
+The Class with the HTTP connection is the Main Activity under the JAVA folder at:
+https://github.com/smith-jordan/360portfolio/blob/master/app/src/main/java/com/myapplication/tutorialspoint/MainActivity.java
 
 
 
