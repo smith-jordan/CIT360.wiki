@@ -8,10 +8,10 @@ https://youtu.be/zjTIane1QLU
 Our team meeting can be found at: https://youtu.be/ImdRq8lkHN8
 I started teaching at 17:40. I worked on UML diagrams and prepaired the following diagrams for the MyPet app we have decided to select for our team. 
 
-# UML:
+## UML:
 https://drive.google.com/folderview?id=0B5h2m4AFImL1eFpfcWM3WjVFX0U&usp=sharing
 
-For the week of 10/11 - 17
+Week of 10/11 - 17
 Our team meeting is at:
 https://youtu.be/E9UDWC6FSxg
 I started teaching at 5.00
@@ -25,8 +25,8 @@ works and then adding the permissions for the network and web by adding the
 By following the tutorial I made the following app at this repository:
 https://github.com/smith-jordan/360portfolio.git
 
-The Class with the HTTP connection is the Main Activity under the JAVA folder at:
+**The Class with the HTTP connection is the Main Activity under the JAVA folder at**:
 https://github.com/smith-jordan/360portfolio/blob/master/app/src/main/java/com/myapplication/tutorialspoint/MainActivity.java
 
 
-
+## Week of 10/18 - 24
